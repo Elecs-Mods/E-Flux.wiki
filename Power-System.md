@@ -1,0 +1,5 @@
+There is a lot to say about the EFlux power system, but let's see if we can keep it simple :)  
+  
+To start things off: The EFlux power system has 2 variables, RP and EF. RP stands for 'Redstone Potential', and EF stands for 'Energetic Flux'. If you multiply these 2, you have the 'energy' value.  
+The RP value of your energy grid is determined by the maching that wants the highest RP. So if you e.g. have 2 machines on your grid, one that wants 6 RP, and one that wants to operate at 12 RP. In this case the RP value of the grid would be 12. The problem is, that all machines have a certain tollerance for the RP, big machines, like engines have a high tolerance, but machines that have sensitive circuitry in the typically have a very low tolerance. In the abovementioned setup, it is very likely that the machine with 6 RP would break. You should also note, that when a machine is not operating it its optimum RP value, its power draw will increase, and the speed reduced.  
+This means that you have to think very carefully about which machines to hook on to which power systems.
