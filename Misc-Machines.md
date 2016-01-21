@@ -3,7 +3,7 @@ Yes, this mod has chunkloaders, but these are different!
 To make sure you can load any chunks whatsoever, you must first make a Chunkloader-controller. BUT, you can only have one chunkloader-controller as a player. Once you've got the controller setup, you can start placing Chunkloader-Subblocks, these blocks will load the chunk they're in (the chunkloader-controller also counts as a chunkloader). Of course, the controller consumes a certain amount of power for every chunk you want to load, and once the controller runs out of power, all chunks will unload. The chunkloader, and it's subblocks are "personal", meaning only you can destroy them.   
    
 ## Growth lamp
-This machine will encourage growth on all plant below it.
+This machine will encourage growth on all plants below it. (5x5 square area)
 
 ## Tesla Coil
 This will, as you would expect, kill everything that comes near it. Has a 3 block range.   
