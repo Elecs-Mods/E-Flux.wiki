@@ -12,7 +12,7 @@ This will, as you would expect, kill everything that comes near it. Has a 3 bloc
 WIP
    
 ## Area mover
-Currently onlt tier one of this thing is craftable. (Tier one has a 5x5x5 radius, tier 2 7x7x7, tier 3 9x9x9, ect)   
+Currently only tier one of this thing is craftable. (Tier one has a 5x5x5 radius, tier 2 7x7x7, tier 3 9x9x9, ect)   
 Place this in the middle of a piece of land you want to move. The range of the tier one is: 5 blocks up, and 2 blocks to either side, resulting in a 5x5x5 cube. To move it, right click the area mover block with the area mover item. If you want to place it, just right click the ground with it. Just make sure the area is clear before you place it, otherwise it will fail to place.   
   
 ## Multimeter
