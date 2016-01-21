@@ -1,4 +1,4 @@
-## EFlux doesn't have a lot of multiblock at this (alpha) stage, but there are definately more to come!
+## E-Flux doesn't have a lot of multiblock at this (alpha) stage, but there are definately more to come!
    
    
 To create a multiblock, you must first build the structure, and then click the "key" block from the structure with a "MultiBlock Toolkit"
