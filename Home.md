@@ -1,6 +1,6 @@
 Welcome to the E-Flux wiki!
 
-EFlux is one of the first 1.8.8 tech-mods. Though this mod is ment to be a little bit different than your usual tech-mod.
+EFlux is one of the first 1.8.8 tech-mods, its aim is to be a little bit different than your usual tech-mod.
 To archieve this, EFlux as its own, unique power-system. This was implemented to be a bit challenging than some of the more common ones, like RF. You can try to hook all your machines on one power line, but over 50% will break.
 To learn more about the power systen, please go to it's wiki page.
 
