@@ -6,14 +6,15 @@ To create a multiblock, you must first build the structure, and then click the "
 # Compressor (3x3)
       
  -> layers    
- XPX | XMX | XXX    
+ XPX | XOX | XXX    
  XIX | RAR | XIX   
  XMX | XXX | XXX   
    
  X = Normal Machine Frame   
  P = Power Inlet   
  I = Item Gate   
- M = Monitor   
+ M = Monitor  
+ O = Motor    
  R = Radiator
  A = Air   
  "key" = Monitor   
