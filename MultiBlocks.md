@@ -1,7 +1,8 @@
 ## E-Flux doesn't have a lot of multiblock at this (alpha) stage, but there are definately more to come!
    
    
-To create a multiblock, you must first build the structure, and then click the "key" block from the structure with a "MultiBlock Toolkit"
+To create a multiblock, you must first build the structure, and then click the "key" block from the structure with a "MultiBlock Toolkit"   
+The layers are from bottom -> top, so the most left layer is the bottom layer.   
    
 # Compressor (3x3)
       
