@@ -1,15 +1,11 @@
 ## E-Flux doesn't have a lot of multiblock at this (alpha) stage, but there are definately more to come!
    
-   
-To create a multiblock, you must first build the structure, and then click the "key" block from the structure with a "MultiBlock Toolkit"   
-The layers are from bottom -> top, so the most left layer is the bottom layer.   
+
+To create a multiblock, you must first build the structure, and then click the "key" block from the structure with a "MultiBlock Toolkit"    
    
 # Compressor (3x3)
       
- -> layers    
- XPX | XOX | XXX    
- XIX | RAR | XIX   
- XMX | XXX | XXX   
+![](http://i.imgur.com/bJeYtaa.png) 
    
  X = Normal Machine Frame   
  P = Power Inlet   
@@ -24,10 +20,7 @@ NOTES: The bottom item gate must face downwards, and should be in output mode, t
    
 # Furnace (3x3)   
    
--> layers    
- XPX | XHX | XXX    
- XIX | HAH | XIX   
- XXX | XGX | XXX   
+![](http://i.imgur.com/Pnw20ec.png)  
    
  X = Basic Machine Frame   
  P = Power Inlet   
@@ -41,10 +34,7 @@ NOTES: The bottom item gate must face downwards, and should be in output mode, t
    
 # Grinder
    
--> layers    
- XPX | XXX | XXX    
- XXX | RAR | XIX   
- XMD | XXX | XXX   
+![](http://i.imgur.com/sykbd7z.png)  
    
  X = Normal Machine Frame   
  P = Power Inlet   
@@ -59,11 +49,7 @@ NOTES: The item gate should be facing upwards and be in input mode. The radiator
 
 # Laser (3x5x3), Mining tool   
    
-  
--> layers    
- XXXXX | XRRRX | XXXXX    
- XXXXI | GLACP | XXXXX   
- XXXXX | XXMMX | XXXXX   
+![](http://i.imgur.com/MAP5DRl.png)
    
  X = Advanced Machine Frame   
  P = Power Inlet   
@@ -77,3 +63,5 @@ NOTES: The item gate should be facing upwards and be in input mode. The radiator
  "key"= Monitor     
    
 NOTES: The item gate should be in output mode. The monitors and radiators should be facing towards the outside of the multiblock. the laser core & lens should be facing towards the heat-resistant glass.
+
+***
